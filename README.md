@@ -42,5 +42,5 @@ To contribute to organisations by using analytical thinking, data visualisation 
 
 Connect With Me
 
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn:https://www.linkedin.com/in/olawale-kehinde-892587275/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BOdrVZ3OBTvCVdnd0VDDIWg%3D%3D
 - GitHub: [Add your GitHub profile URL]
