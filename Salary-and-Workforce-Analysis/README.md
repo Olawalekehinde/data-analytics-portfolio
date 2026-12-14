@@ -38,7 +38,7 @@ Project Files
 - Dashboard screenshot
 
 Dashboard Preview
-
+![Salary and Workforce Dashboard](<Salary and Workforce Dashboard.jpeg>)
 Author
 Olawale Kehinde
 
