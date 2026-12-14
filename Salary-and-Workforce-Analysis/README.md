@@ -38,7 +38,6 @@ Project Files
 - Dashboard screenshot
 
 Dashboard Preview
-*Dashboard screenshot will be displayed here.*
 
 Author
 Olawale Kehinde
