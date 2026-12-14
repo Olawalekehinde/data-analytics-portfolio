@@ -1,46 +1,54 @@
-OLАWALE KEHINDE | DATA ANALYTICS PORTFOLIO
+Supermarket Sales Analysis Using Power BI
 
-About Me
+1. Project Overview
+This project explores supermarket sales data to understand revenue performance, customer purchasing behaviour, product category performance and sales trends across different branches.
 
-I am an aspiring Data Analyst with a background in Statistics and a strong interest in transforming raw data into meaningful insights that support informed business decisions.
+2. Project Objectives
+- Evaluate revenue performance across branches.
+- Identify the best-performing product categories.
+- Compare purchasing behaviour between members and normal customers.
+- Analyse customer spending patterns by gender.
+- Identify the day contributing the highest percentage of revenue.
 
-I have developed practical skills in Microsoft Excel and Power BI, with experience in data cleaning, data analysis, dashboard development, data visualisation and business intelligence.
+3. Tools and Technologies
+- Microsoft Excel
+- Power BI
+- Power Query
+- DAX
 
-My goal is to use data-driven insights to solve business problems, identify trends and support strategic decision-making.
- Technical Skills
+4. Key Performance Areas
+- Branch revenue performance
+- Product category analysis
+- Customer membership analysis
+- Gender-based spending analysis
+- Daily revenue contribution
 
-- Microsoft Excel: Data Cleaning, Pivot Tables, Data Analysis, Dashboard Development and Calculated Measures.
-- Power BI: Data Transformation, DAX Measures, Interactive Dashboards and Data Visualisation.
-  
-MySQL: Currently developing my SQL querying and database management skills.
+Key Findings
+1. Branch C recorded the highest revenue.
+2. Food & Beverages recorded the longest bar among the product categories analysed.
+3. Members generated higher revenue than normal customers.
+4. Female customers recorded higher average spending.
+5. Saturday contributed the highest percentage of revenue.
+6. Female members generated more revenue among members, while normal male customers generated more revenue among normal customers.
 
- Featured Projects
+Business Insights
+The analysis highlights differences in revenue contribution across branches, customer segments and product categories.
 
-1. Supermarket Sales Analysis
-Tool: Power BI
+These findings provide useful information for understanding customer purchasing patterns and identifying areas of strong sales performance.
 
-Analysis of supermarket sales performance, customer purchasing behaviour, product categories, branch performance and revenue trends.
+Recommendations
+- Investigate the factors driving Branch C's stronger revenue performance.
+- Review product category performance to identify opportunities for improving sales.
+- Develop customer retention strategies for membership customers.
+- Use customer purchasing patterns to inform targeted marketing campaigns.
+- Consider Saturday sales trends when planning inventory and staffing.
 
- 2. Retail Sales Performance Analysis
-Tool: Microsoft Excel
+Project Deliverables
+- Original supermarket sales dataset.
+- Power BI dashboard.
+- Project documentation.
 
-Exploration of sales revenue, profitability, product performance, regional performance and expense ratios.
+Author
+Olawale Kehinde
 
- 3. Employee Salary and Workforce Analysis
-Tools: Microsoft Excel / Power BI
-
-Analysis of employee salaries, workforce distribution, age groups, gender distribution and employee tenure.
-
-Education
-
-Higher National Diploma (HND) in Statistics  
-Federal Polytechnic Offa
-
-Career Objective
-
-To contribute to organisations by using analytical thinking, data visualisation and business intelligence to transform data into actionable insights.
-
-Connect With Me
-
-- LinkedIn:https://www.linkedin.com/in/olawale-kehinde-892587275/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BOdrVZ3OBTvCVdnd0VDDIWg%3D%3D
-- GitHub:https://github.com/Olawalekehinde
+Aspiring Data Analyst | Excel | Power BI | Business Intelligence
