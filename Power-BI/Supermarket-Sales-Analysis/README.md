@@ -36,3 +36,5 @@ Project Files
 
 Author
 Olawale Kehinde
+## Dashboard Preview
+![Supermarket Sales Dashboard](my%20screenshot.png)
