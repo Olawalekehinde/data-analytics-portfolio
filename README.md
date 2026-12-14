@@ -34,9 +34,9 @@ Project Files
 - Completed Excel analysis and dashboard
 
 Dashboard Preview
-Coca Cola Retail Dashboard.jpg
+
+![Coca Cola Retail Dashboard](<Coca Cola Retail Dashboard.jpg>)
 
 Author
 Olawale Kehinde
-Dashboard screenshot will be displayed here.
 Aspiring Data Analyst | Excel | Power BI | Data Analytics
