@@ -34,8 +34,7 @@ Project Files
 - Completed Excel analysis and dashboard
 
 Dashboard Preview
-
-![Coca Cola Retail Dashboard](<Coca Cola Retail Dashboard.jpg>)
+![Coca-Cola Retail Dashboard](Excel/Retail-Sales-Performance-Analysis/Coca%20Cola%20Retail%20Dashboard.jpg)
 
 Author
 Olawale Kehinde
